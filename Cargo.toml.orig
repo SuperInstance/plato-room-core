@@ -1,0 +1,27 @@
+[package]
+name = "plato-room-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "no_std core of the PLATO chess room: canonical bytes, SHA-256 digests, hash-chained public event log, content-addressed tiles, per-move reason commitments and board-hash chain."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["plato", "chess", "no-std", "hash-chain", "commitment"]
+categories = ["no-std", "embedded", "algorithms"]
+repository = "https://github.com/SuperInstance/plato-room-core"
+documentation = "https://docs.rs/plato-room-core"
+homepage = "https://crates.io/crates/plato-room-core"
+publish = true
+exclude = [
+    "logs/*",
+    "scratch/*",
+    "off-duty.md",
+]
+
+[lib]
+name = "plato_room_core"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[dependencies]
+chess-core = "0.1"

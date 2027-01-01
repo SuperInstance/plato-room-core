@@ -1,0 +1,94 @@
+ROOTGATE plato-room-core msrv=1.70.0 feat=none src=/home/proart/tmp/ci-repair-plato-room-core/candidate
+--- prereg sidecars
+--- prereg md hashes
+=== stable_test
+   Compiling chess-core v0.1.0
+   Compiling plato-room-core v0.1.1 (/home/proart/tmp/rootgate/plato-room-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.99s
+     Running unittests src/lib.rs (target/debug/deps/plato_room_core-1a151c733552713c)
+
+running 24 tests
+test board::tests::different_positions_hash_differently ... ok
+test board::tests::start_position_hash_is_stable ... ok
+test canonical::tests::roundtrip_all_field_kinds ... ok
+test commitment::tests::digest_matches_manual_sha256 ... ok
+test digest::tests::uppercase_hex_parses ... ok
+test digest::tests::hex_roundtrip ... ok
+test commitment::tests::verifies_the_right_text_only ... ok
+test canonical::tests::truncated_input_is_an_error ... ok
+test canonical::tests::encoding_is_unambiguous ... ok
+test event::tests::roundtrip ... ok
+test commitment::tests::different_salt_gives_different_commitment ... ok
+test event::tests::unknown_tag_is_rejected ... ok
+test hlc::tests::stamps_are_strictly_increasing ... ok
+test log::tests::bytes_roundtrip ... ok
+test log::tests::chain_verifies_and_head_advances ... ok
+test log::tests::tampering_is_detected ... ok
+test sha256::tests::fips_448bit_vector ... ok
+test log::tests::truncated_bytes_are_rejected ... ok
+test sha256::tests::fips_abc_vector ... ok
+test sha256::tests::fips_empty_vector ... ok
+test tile::tests::insert_is_idempotent ... ok
+test tile::tests::kind_index_separates_kinds ... ok
+test sha256::tests::streaming_matches_one_shot ... ok
+test tile::tests::same_content_same_id ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests plato_room_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+stable_test_EXIT=0
+=== msrv_test
+warning: unused manifest key: package.autolib
+   Compiling chess-core v0.1.0
+   Compiling plato-room-core v0.1.1 (/home/proart/tmp/rootgate/plato-room-core)
+    Finished test [unoptimized + debuginfo] target(s) in 1.25s
+     Running unittests src/lib.rs (target/debug/deps/plato_room_core-38d7fcfdd261d33e)
+
+running 24 tests
+test board::tests::different_positions_hash_differently ... ok
+test board::tests::start_position_hash_is_stable ... ok
+test canonical::tests::encoding_is_unambiguous ... ok
+test canonical::tests::roundtrip_all_field_kinds ... ok
+test canonical::tests::truncated_input_is_an_error ... ok
+test commitment::tests::different_salt_gives_different_commitment ... ok
+test commitment::tests::digest_matches_manual_sha256 ... ok
+test commitment::tests::verifies_the_right_text_only ... ok
+test digest::tests::hex_roundtrip ... ok
+test digest::tests::uppercase_hex_parses ... ok
+test event::tests::roundtrip ... ok
+test event::tests::unknown_tag_is_rejected ... ok
+test hlc::tests::stamps_are_strictly_increasing ... ok
+test log::tests::chain_verifies_and_head_advances ... ok
+test log::tests::bytes_roundtrip ... ok
+test log::tests::truncated_bytes_are_rejected ... ok
+test sha256::tests::fips_448bit_vector ... ok
+test sha256::tests::fips_abc_vector ... ok
+test log::tests::tampering_is_detected ... ok
+test sha256::tests::fips_empty_vector ... ok
+test sha256::tests::streaming_matches_one_shot ... ok
+test tile::tests::insert_is_idempotent ... ok
+test tile::tests::kind_index_separates_kinds ... ok
+test tile::tests::same_content_same_id ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests plato_room_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking chess-core v0.1.0
+    Checking plato-room-core v0.1.1 (/home/proart/tmp/rootgate/plato-room-core)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.26s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY plato-room-core feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0

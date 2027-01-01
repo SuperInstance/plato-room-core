@@ -10,7 +10,7 @@ checksum = "47537663249765c6d684d9678883a3d48f9324cd434b224ee1f4116e6c6e7c65"
 
 [[package]]
 name = "plato-room-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "chess-core",
 ]

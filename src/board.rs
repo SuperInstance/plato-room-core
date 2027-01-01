@@ -13,8 +13,8 @@ use crate::digest::Digest;
 /// Canonical bytes of a position.
 pub fn position_bytes(pos: &Position) -> alloc::vec::Vec<u8> {
     let mut c = Canonical::new();
-    for sq in 0..64 {
-        c.u8(pos.board[sq]);
+    for &byte in &pos.board {
+        c.u8(byte);
     }
     c.u8(pos.side)
         .u8(pos.castling)
@@ -27,8 +27,8 @@ pub fn position_bytes(pos: &Position) -> alloc::vec::Vec<u8> {
 /// SHA-256 board hash of a position.
 pub fn board_hash(pos: &Position) -> Digest {
     let mut c = Canonical::new();
-    for sq in 0..64 {
-        c.u8(pos.board[sq]);
+    for &byte in &pos.board {
+        c.u8(byte);
     }
     c.u8(pos.side)
         .u8(pos.castling)
